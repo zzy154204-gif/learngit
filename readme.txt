@@ -5,3 +5,4 @@ Git track changes of files.
 Creating a new branch is quick.
 Creating a new branch is quick and simple.
 Try using something to display merge.
+When you are working,but you suddenly face a bug.
